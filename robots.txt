@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nakajin45.github.io/senpin-links/sitemap.xml
